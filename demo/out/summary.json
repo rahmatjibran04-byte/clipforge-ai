@@ -24,7 +24,7 @@
       "silence": 0.41
     },
     "text": "Lu kalau misalnya di super bullish kayak gitu lu berapa percent... ...dari portfolio yang lu biasanya willing buat taro? Mungkin ini contohnya ada study case gue sempat sizing lumayan... ...gede di tram di tram itu gue pas market cap kecil... ...gue sizing hampir 50 % lah. Tapi saat itu di tram itu sudah super high conviction. Berarti lu sebenernya ya ini menarik banget ya lu punya super high... ...conviction juga bukan 100 % maksud gue. Bukan, ini menarik ya. Pada misalnya orang warm -warm dragon -dragon. Kenapa kan 100 % lu kan maksudnya gini lu bikin gak sih 50 %? Lu kan saat itu kan lagi super high conviction dan akhirnya naik berapa... ...100 kali lipat? 100 kali lipat itu life changing money lah. Lu masukin 50 % Porto, naik 100x. Langsung punya 51x serta total.",
-    "headline": "50% → 100X",
+    "headline": "50% \u2192 100X",
     "topWords": [
       "super",
       "tram",
@@ -126,5 +126,5 @@
     "thumbnail": 23.788
   },
   "totalSec": 1411,
-  "notes": "After run 3, three fixes were applied and the affected stages re-run on the same ASR output (no ASR re-run): (1) captions.mjs rewritten to per-word Dialogue events with {\\c} colour overrides - the \\k karaoke sweep renders with wrong timing in this FFmpeg/libass build (verified by controlled test); re-render took 314s. (2) score.mjs headline now recognises standalone '%'/'x' tokens and prefers the X phrasing on ties: headline '50 -> 100' became '50% -> 100X'. (3) run.mjs thumbnail frame now picks the highest-energy CAPTION-FREE second (file t=190, short t=34.56); thumbnail regenerated. The short.mp4 and thumbnail.png in this folder are the FIXED versions."
+  "notes": "After run 3, three fixes were applied and the affected stages re-run on the same ASR output (no ASR re-run): (1) captions.mjs rewritten to per-word Dialogue events with {\\c} colour overrides - the \\k karaoke sweep renders with wrong timing in this FFmpeg/libass build (verified by controlled test); re-render took 314s. (2) score.mjs headline now recognises standalone '%'/'x' tokens and prefers the X phrasing on ties: headline '50 -> 100' became '50% -> 100X'. (3) run.mjs thumbnail frame now picks the highest-energy CAPTION-FREE second (file t=190, short t=34.56); thumbnail regenerated. The short.mp4 and thumbnail.png in this folder are the FIXED versions. (4) 3 Dec ~01:10 WIB \u2014 subtitle jumping ('loncat') fixed in pipeline/captions.mjs: the old captions.ass had 23 overlapping per-word events (chunk-boundary tail/lead-in collision), so libass stacked two lines from t=0.91s. captions.mjs now normalises the event timeline (no overlap, no mid-phrase gap, real pauses kept); new captions.ass has 0 overlaps (136 events) and short.mp4 was re-rendered (297s, same audio, 55.02s). QA: out/qa/QA-REPORT-subtitle-fix.md, PASS 9.5/10, 9 after-frames verified."
 }
