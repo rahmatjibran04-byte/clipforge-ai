@@ -110,3 +110,12 @@ node pipeline/run.mjs demo/test-input.mp4 demo/out --model small
 - Three bugs found by verification and fixed in the code (see
   `summary.json` notes): karaoke `\k` timing, headline units,
   thumbnail subtitle fragment.
+- **Fix 4 (3 Dec ~01:10 WIB): subtitle jumping ("loncat").** The old
+  `captions.ass` had 23 overlapping per-word events (chunk-boundary
+  tail/lead-in collision); libass stacked them as two lines from t=0.91 s
+  onward. `pipeline/captions.mjs` now normalises the event timeline
+  (no overlap, no mid-phrase gap, real pauses kept). New `captions.ass`
+  (0 overlaps, 136 events) + re-rendered `short.mp4` (55.02 s, same
+  audio) verified in `out/qa/QA-REPORT-subtitle-fix.md` — 9 after-frames,
+  single stable line, active word yellow. Before-frames in
+  `out/qa/fix-subs-before/`, after-frames in `out/qa/fix-subs-after/`.
