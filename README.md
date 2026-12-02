@@ -6,6 +6,31 @@ a thumbnail — no account, no YouTube connection, no paid API.
 
 Built for **SLAY HACKS 2026** (Devpost, deadline 8 Dec 2026 05:00 WIB).
 
+<p align="center">
+  <img src="demo/out/thumbnail.png" width="300" alt="Thumbnail: 50% → 100X">
+  <img src="demo/out/qa/fix-subs-after/t51.00.png" width="300" alt="Short frame: karaoke subtitles, active word '100x.' in yellow">
+</p>
+
+> **Demo video (2–4 min) coming soon** — the walkthrough video is being recorded; the Short below is already verified end-to-end.
+
+## Results — verified on a real video
+
+Input: 5 min 10 s of a Bevan Pramudito podcast (Leon Hartono episode,
+1280×720). The moment the scorer had to find was already known from earlier
+manual editing: "50% of the portfolio into the Trump coin → 100×".
+
+| What | Result | Proof |
+| --- | --- | --- |
+| Correct moment found | 155.44–210.46 s (55.02 s), score 0.752, headline "50% → 100X" | [moment.json](demo/out/moment.json) |
+| Overlap with the known moment | 49.5 s of 51 s = **97%** | [summary.json](demo/out/summary.json) |
+| Short produced | 1080×1920, 30 fps, 55.02 s, 9.7 MB | [short.mp4](demo/out/short.mp4) |
+| Karaoke subtitles | word-by-word, active word yellow, no black box; sync verified by independent ASR | [QA report](demo/out/qa/QA-REPORT-subtitle-fix.md) |
+| Server test | upload → job DONE → download, all HTTP 200 | [job.json](demo/out/job.json) |
+| Bugs found & fixed | 4 — karaoke `\k` timing, headline losing its unit, thumbnail with a subtitle fragment, jumping (overlapping) subtitle events | [summary.json](demo/out/summary.json) |
+
+Watch the Short: [demo/out/short.mp4](demo/out/short.mp4). Full run log:
+[demo/README.md](demo/README.md).
+
 ## What it does
 
 ```
@@ -22,7 +47,8 @@ video file (MP4 / WebM / MOV)
         ▼
   3. Forge — FFmpeg cuts the moment, reframes to 1080×1920 vertical,
      burns in karaoke subtitles (active word yellow #FFD60A, no black
-     box), renders a thumbnail with an English headline + face sticker
+     box), renders a thumbnail with an English headline (face sticker
+     when libEGL is available — see Known limits)
         │
         ▼
   short.mp4 + thumbnail.png — ready to post
@@ -83,7 +109,7 @@ clipforge/
 │   ├── score.mjs         sliding-window moment scorer (see table above)
 │   ├── captions.mjs      karaoke .ass: Montserrat Bold 64pt, yellow active word
 │   ├── render.mjs        FFmpeg: blurred-fill 1080×1920, burned captions, AAC
-│   ├── thumbnail.py      PIL thumbnail: English headline + BlazeFace face sticker
+│   ├── thumbnail.py      PIL thumbnail: English headline (+ BlazeFace face sticker when libEGL is available)
 │   └── models/           blaze_face_short_range.tflite (MediaPipe, local)
 ├── jobs/                 per-upload job folders (created at runtime)
 └── demo/                 end-to-end test input + outputs (see demo/README.md)
