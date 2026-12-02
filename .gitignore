@@ -1,0 +1,9 @@
+# Runtime job folders (created per upload by server.mjs)
+jobs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
