@@ -96,8 +96,24 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 `;
 
   const lines = [header];
-  let events = 0;
-  for (const chunk of chunks) {
+  // Build one event per word, then normalise the timeline globally.
+  // Whisper word timings overlap across chunk boundaries (a word's end can
+  // pass the next word's start), and the old code's +0.10 s tail on a
+  // chunk's last word vs the -0.05 s lead-in on the next chunk's first word
+  // made neighbouring events overlap. Two simultaneous events make libass
+  // stack them as two lines, so the subtitle block jumped up and down
+  // ("loncat", found by ukup on 3 Dec 2026 — 23 overlaps in the old file).
+  // Normalisation guarantees:
+  //   * no two events ever overlap: end[i] <= start[i+1];
+  //   * no gap inside one phrase: if the next word follows within 0.5 s
+  //     (same chunk, or a MAX_WORDS break mid-phrase), end[i] = start[i+1],
+  //     so one subtitle line stays on screen continuously;
+  //   * real pauses (>= 0.5 s between words: sentence ends, silences) keep
+  //     their gap — the subtitle correctly disappears while nobody speaks.
+  const events = [];
+  const momentDur = moment.end - moment.start;
+  for (let c = 0; c < chunks.length; c++) {
+    const chunk = chunks[c];
     for (let j = 0; j < chunk.length; j++) {
       const w = chunk[j];
       const start = Math.max(0, j === 0 ? w.start - 0.05 : w.start - 0.02);
@@ -105,7 +121,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
       if (j + 1 < chunk.length) {
         end = Math.max(start + 0.05, chunk[j + 1].start - 0.02);
       } else {
-        end = w.end + 0.1;
+        end = Math.min(w.end + 0.1, momentDur);
       }
       // Same chunk text every time; only the active word is yellow.
       let text = "";
@@ -114,12 +130,30 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         else text += esc(chunk[i].word);
         if (i < chunk.length - 1) text += " ";
       }
-      lines.push(`Dialogue: 0,${assTime(start)},${assTime(end)},Karaoke,,0,0,0,,${text}`);
-      events++;
+      events.push({ start, end, chunk: c, text, wordStart: w.start, wordEnd: w.end });
     }
   }
+  for (let i = 0; i + 1 < events.length; i++) {
+    const cur = events[i];
+    const nxt = events[i + 1];
+    const wordGap = nxt.wordStart - cur.wordEnd;
+    if (cur.chunk === nxt.chunk || wordGap < 0.5) {
+      cur.end = nxt.start; // seamless inside one phrase
+    } else {
+      cur.end = Math.min(cur.end, nxt.start); // clamp overlap, keep the pause
+    }
+    if (cur.end <= cur.start) {
+      // Pathological timing (not seen in real Whisper output): keep a
+      // minimal event and push the next event's start to match.
+      cur.end = cur.start + 0.05;
+      nxt.start = cur.end;
+    }
+  }
+  for (const ev of events) {
+    lines.push(`Dialogue: 0,${assTime(ev.start)},${assTime(ev.end)},Karaoke,,0,0,0,,${ev.text}`);
+  }
   writeFileSync(outPath, lines.join("\n") + "\n");
-  console.log(JSON.stringify({ events, chunks: chunks.length, words: ws.length, out: outPath }));
+  console.log(JSON.stringify({ events: events.length, chunks: chunks.length, words: ws.length, out: outPath }));
 }
 
 main();
