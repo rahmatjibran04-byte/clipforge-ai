@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClipForge AI — Long video in, Short out</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>ClipForge <span>AI</span></h1>
+  <p class="tagline">Upload a long video. The agent finds the best moment and forges a vertical Short — karaoke subtitles, thumbnail, ready to post.</p>
+</header>
+
+<main>
+  <section class="card" id="upload-card">
+    <h2>1 · Upload your video</h2>
+    <div id="dropzone" tabindex="0">
+      <p class="dz-big">Drop a video file here, or</p>
+      <label class="btn" for="file-input">Choose a file</label>
+      <input type="file" id="file-input" accept="video/*" hidden>
+      <p class="dz-note">MP4, WebM or MOV · up to 1 GB · processed locally on this machine — your video never leaves it.</p>
+    </div>
+    <div id="upload-progress" class="hidden">
+      <div class="bar"><div id="upload-bar"></div></div>
+      <p id="upload-label">Uploading…</p>
+    </div>
+  </section>
+
+  <section class="card hidden" id="job-card">
+    <h2>2 · The agent is working</h2>
+    <ol id="stages">
+      <li data-stage="probe">Checking the video</li>
+      <li data-stage="asr">Transcribing audio (local ASR)</li>
+      <li data-stage="score">Finding the best moment</li>
+      <li data-stage="captions">Writing karaoke subtitles</li>
+      <li data-stage="render">Cutting and rendering the Short</li>
+      <li data-stage="thumbnail">Making the thumbnail</li>
+    </ol>
+    <div class="bar"><div id="job-bar"></div></div>
+    <p id="job-label">Starting…</p>
+    <p id="job-error" class="error hidden"></p>
+  </section>
+
+  <section class="card hidden" id="result-card">
+    <h2>3 · Your Short is ready</h2>
+    <div class="result-grid">
+      <video id="result-video" controls playsinline preload="metadata"></video>
+      <div class="result-side">
+        <img id="result-thumb" alt="Thumbnail">
+        <dl id="moment-info"></dl>
+        <div class="actions">
+          <a id="dl-video" class="btn" download>Download Short (MP4)</a>
+          <a id="dl-thumb" class="btn ghost" download>Download thumbnail (PNG)</a>
+        </div>
+      </div>
+    </div>
+    <details>
+      <summary>Transcript of the chosen moment</summary>
+      <p id="moment-text"></p>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2>How it works</h2>
+    <ol class="how">
+      <li><b>Transcribe.</b> faster-whisper (local, no API key) transcribes the audio with word-level timestamps.</li>
+      <li><b>Score.</b> The agent slides a 40–60 s window over the transcript and scores each one on numbers, hook words, questions, vocal energy, speech density and repetition — then snaps the winner to word boundaries.</li>
+      <li><b>Forge.</b> FFmpeg cuts the moment, reframes it to 1080×1920 vertical, burns in karaoke subtitles (active word yellow, no black box), and renders the thumbnail.</li>
+    </ol>
+    <p class="fine">No account. No YouTube connection. No paid API. Built for SLAY HACKS 2026.</p>
+  </section>
+
+  <section class="card">
+    <h2>Recent jobs</h2>
+    <ul id="recent-jobs"><li>Loading…</li></ul>
+  </section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>
