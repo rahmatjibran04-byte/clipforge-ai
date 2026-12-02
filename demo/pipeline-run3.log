@@ -1,0 +1,16 @@
+probe: 1280x720 h264+aac, 310.0s
+audio: 310.0s, model: small
+detected language: id (prob 1.00)
+words: 799, segments: 91
+first: {'word': '...off', 'start': 0.0, 'end': 0.14}
+last: {'word': 'cash.', 'start': 309.26, 'end': 309.54}
+{"start":155.44,"end":210.46,"duration":55.02,"score":0.752,"headline":"50 → 100"}
+moment: 155.44s – 210.46s (score 0.752, headline "50 → 100")
+{"events":36,"words":136,"out":"demo/out/captions.ass"}
+{"out":"demo/out/short.mp4","thumbFrame":"demo/out/thumb-frame.png","duration":55.02000000000001,"start":155.44,"end":210.46}
+/home/hatch/.local/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+face sticker skipped: libEGL.so.1: cannot open shared object file: No such file or directory
+face sticker: no face found / model missing
+thumbnail: demo/out/thumbnail.png (1080x1920)
+DONE in 1411s — short: demo/out/short.mp4
