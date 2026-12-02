@@ -1,0 +1,149 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Montserrat,64,&H00FFFFFF,&H000AD6FF,&H00000000,&HFF000000,-1,0,0,0,100,100,0,0,1,5,2,2,80,80,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.06,Karaoke,,0,0,0,,{\c&H000AD6FF}Lu{\c&H00FFFFFF} kalau misalnya di super
+Dialogue: 0,0:00:00.06,0:00:00.22,Karaoke,,0,0,0,,Lu {\c&H000AD6FF}kalau{\c&H00FFFFFF} misalnya di super
+Dialogue: 0,0:00:00.22,0:00:00.50,Karaoke,,0,0,0,,Lu kalau {\c&H000AD6FF}misalnya{\c&H00FFFFFF} di super
+Dialogue: 0,0:00:00.50,0:00:00.66,Karaoke,,0,0,0,,Lu kalau misalnya {\c&H000AD6FF}di{\c&H00FFFFFF} super
+Dialogue: 0,0:00:00.66,0:00:01.06,Karaoke,,0,0,0,,Lu kalau misalnya di {\c&H000AD6FF}super{\c&H00FFFFFF}
+Dialogue: 0,0:00:00.91,0:00:01.32,Karaoke,,0,0,0,,{\c&H000AD6FF}bullish{\c&H00FFFFFF} kayak gitu lu berapa
+Dialogue: 0,0:00:01.32,0:00:01.45,Karaoke,,0,0,0,,bullish {\c&H000AD6FF}kayak{\c&H00FFFFFF} gitu lu berapa
+Dialogue: 0,0:00:01.45,0:00:01.69,Karaoke,,0,0,0,,bullish kayak {\c&H000AD6FF}gitu{\c&H00FFFFFF} lu berapa
+Dialogue: 0,0:00:01.69,0:00:02.32,Karaoke,,0,0,0,,bullish kayak gitu {\c&H000AD6FF}lu{\c&H00FFFFFF} berapa
+Dialogue: 0,0:00:02.32,0:00:02.66,Karaoke,,0,0,0,,bullish kayak gitu lu {\c&H000AD6FF}berapa{\c&H00FFFFFF}
+Dialogue: 0,0:00:02.51,0:00:03.28,Karaoke,,0,0,0,,{\c&H000AD6FF}percent...{\c&H00FFFFFF}
+Dialogue: 0,0:00:03.13,0:00:03.69,Karaoke,,0,0,0,,{\c&H000AD6FF}...dari{\c&H00FFFFFF} portfolio yang lu biasanya
+Dialogue: 0,0:00:03.69,0:00:04.10,Karaoke,,0,0,0,,...dari {\c&H000AD6FF}portfolio{\c&H00FFFFFF} yang lu biasanya
+Dialogue: 0,0:00:04.10,0:00:04.38,Karaoke,,0,0,0,,...dari portfolio {\c&H000AD6FF}yang{\c&H00FFFFFF} lu biasanya
+Dialogue: 0,0:00:04.38,0:00:04.67,Karaoke,,0,0,0,,...dari portfolio yang {\c&H000AD6FF}lu{\c&H00FFFFFF} biasanya
+Dialogue: 0,0:00:04.67,0:00:05.16,Karaoke,,0,0,0,,...dari portfolio yang lu {\c&H000AD6FF}biasanya{\c&H00FFFFFF}
+Dialogue: 0,0:00:05.01,0:00:05.38,Karaoke,,0,0,0,,{\c&H000AD6FF}willing{\c&H00FFFFFF} buat taro?
+Dialogue: 0,0:00:05.38,0:00:05.69,Karaoke,,0,0,0,,willing {\c&H000AD6FF}buat{\c&H00FFFFFF} taro?
+Dialogue: 0,0:00:05.69,0:00:06.07,Karaoke,,0,0,0,,willing buat {\c&H000AD6FF}taro?{\c&H00FFFFFF}
+Dialogue: 0,0:00:06.26,0:00:06.40,Karaoke,,0,0,0,,{\c&H000AD6FF}Mungkin{\c&H00FFFFFF} ini contohnya ada study
+Dialogue: 0,0:00:06.40,0:00:06.95,Karaoke,,0,0,0,,Mungkin {\c&H000AD6FF}ini{\c&H00FFFFFF} contohnya ada study
+Dialogue: 0,0:00:06.95,0:00:07.63,Karaoke,,0,0,0,,Mungkin ini {\c&H000AD6FF}contohnya{\c&H00FFFFFF} ada study
+Dialogue: 0,0:00:07.63,0:00:07.84,Karaoke,,0,0,0,,Mungkin ini contohnya {\c&H000AD6FF}ada{\c&H00FFFFFF} study
+Dialogue: 0,0:00:07.84,0:00:08.22,Karaoke,,0,0,0,,Mungkin ini contohnya ada {\c&H000AD6FF}study{\c&H00FFFFFF}
+Dialogue: 0,0:00:08.07,0:00:08.44,Karaoke,,0,0,0,,{\c&H000AD6FF}case{\c&H00FFFFFF} gue sempat sizing
+Dialogue: 0,0:00:08.44,0:00:08.67,Karaoke,,0,0,0,,case {\c&H000AD6FF}gue{\c&H00FFFFFF} sempat sizing
+Dialogue: 0,0:00:08.67,0:00:09.35,Karaoke,,0,0,0,,case gue {\c&H000AD6FF}sempat{\c&H00FFFFFF} sizing
+Dialogue: 0,0:00:09.35,0:00:10.97,Karaoke,,0,0,0,,case gue sempat {\c&H000AD6FF}sizing{\c&H00FFFFFF}
+Dialogue: 0,0:00:10.82,0:00:11.28,Karaoke,,0,0,0,,{\c&H000AD6FF}lumayan...{\c&H00FFFFFF}
+Dialogue: 0,0:00:11.13,0:00:11.34,Karaoke,,0,0,0,,{\c&H000AD6FF}...gede{\c&H00FFFFFF} di tram di tram
+Dialogue: 0,0:00:11.34,0:00:11.48,Karaoke,,0,0,0,,...gede {\c&H000AD6FF}di{\c&H00FFFFFF} tram di tram
+Dialogue: 0,0:00:11.48,0:00:11.67,Karaoke,,0,0,0,,...gede di {\c&H000AD6FF}tram{\c&H00FFFFFF} di tram
+Dialogue: 0,0:00:11.67,0:00:12.48,Karaoke,,0,0,0,,...gede di tram {\c&H000AD6FF}di{\c&H00FFFFFF} tram
+Dialogue: 0,0:00:12.48,0:00:12.85,Karaoke,,0,0,0,,...gede di tram di {\c&H000AD6FF}tram{\c&H00FFFFFF}
+Dialogue: 0,0:00:12.70,0:00:13.23,Karaoke,,0,0,0,,{\c&H000AD6FF}itu{\c&H00FFFFFF} gue pas market cap
+Dialogue: 0,0:00:13.23,0:00:13.88,Karaoke,,0,0,0,,itu {\c&H000AD6FF}gue{\c&H00FFFFFF} pas market cap
+Dialogue: 0,0:00:13.88,0:00:14.54,Karaoke,,0,0,0,,itu gue {\c&H000AD6FF}pas{\c&H00FFFFFF} market cap
+Dialogue: 0,0:00:14.54,0:00:14.78,Karaoke,,0,0,0,,itu gue pas {\c&H000AD6FF}market{\c&H00FFFFFF} cap
+Dialogue: 0,0:00:14.78,0:00:15.12,Karaoke,,0,0,0,,itu gue pas market {\c&H000AD6FF}cap{\c&H00FFFFFF}
+Dialogue: 0,0:00:14.97,0:00:15.68,Karaoke,,0,0,0,,{\c&H000AD6FF}kecil...{\c&H00FFFFFF}
+Dialogue: 0,0:00:16.13,0:00:16.72,Karaoke,,0,0,0,,{\c&H000AD6FF}...gue{\c&H00FFFFFF} sizing hampir 50 %
+Dialogue: 0,0:00:16.72,0:00:17.26,Karaoke,,0,0,0,,...gue {\c&H000AD6FF}sizing{\c&H00FFFFFF} hampir 50 %
+Dialogue: 0,0:00:17.26,0:00:18.22,Karaoke,,0,0,0,,...gue sizing {\c&H000AD6FF}hampir{\c&H00FFFFFF} 50 %
+Dialogue: 0,0:00:18.22,0:00:18.51,Karaoke,,0,0,0,,...gue sizing hampir {\c&H000AD6FF}50{\c&H00FFFFFF} %
+Dialogue: 0,0:00:18.51,0:00:18.91,Karaoke,,0,0,0,,...gue sizing hampir 50 {\c&H000AD6FF}%{\c&H00FFFFFF}
+Dialogue: 0,0:00:18.76,0:00:19.03,Karaoke,,0,0,0,,{\c&H000AD6FF}lah.{\c&H00FFFFFF}
+Dialogue: 0,0:00:19.91,0:00:20.50,Karaoke,,0,0,0,,{\c&H000AD6FF}Tapi{\c&H00FFFFFF} saat itu di tram
+Dialogue: 0,0:00:20.50,0:00:21.06,Karaoke,,0,0,0,,Tapi {\c&H000AD6FF}saat{\c&H00FFFFFF} itu di tram
+Dialogue: 0,0:00:21.06,0:00:21.35,Karaoke,,0,0,0,,Tapi saat {\c&H000AD6FF}itu{\c&H00FFFFFF} di tram
+Dialogue: 0,0:00:21.35,0:00:21.60,Karaoke,,0,0,0,,Tapi saat itu {\c&H000AD6FF}di{\c&H00FFFFFF} tram
+Dialogue: 0,0:00:21.60,0:00:21.94,Karaoke,,0,0,0,,Tapi saat itu di {\c&H000AD6FF}tram{\c&H00FFFFFF}
+Dialogue: 0,0:00:21.79,0:00:22.10,Karaoke,,0,0,0,,{\c&H000AD6FF}itu{\c&H00FFFFFF} sudah super high conviction.
+Dialogue: 0,0:00:22.10,0:00:22.51,Karaoke,,0,0,0,,itu {\c&H000AD6FF}sudah{\c&H00FFFFFF} super high conviction.
+Dialogue: 0,0:00:22.51,0:00:23.35,Karaoke,,0,0,0,,itu sudah {\c&H000AD6FF}super{\c&H00FFFFFF} high conviction.
+Dialogue: 0,0:00:23.35,0:00:23.91,Karaoke,,0,0,0,,itu sudah super {\c&H000AD6FF}high{\c&H00FFFFFF} conviction.
+Dialogue: 0,0:00:23.91,0:00:24.66,Karaoke,,0,0,0,,itu sudah super high {\c&H000AD6FF}conviction.{\c&H00FFFFFF}
+Dialogue: 0,0:00:25.09,0:00:25.67,Karaoke,,0,0,0,,{\c&H000AD6FF}Berarti{\c&H00FFFFFF} lu sebenernya ya ini
+Dialogue: 0,0:00:25.67,0:00:25.82,Karaoke,,0,0,0,,Berarti {\c&H000AD6FF}lu{\c&H00FFFFFF} sebenernya ya ini
+Dialogue: 0,0:00:25.82,0:00:26.32,Karaoke,,0,0,0,,Berarti lu {\c&H000AD6FF}sebenernya{\c&H00FFFFFF} ya ini
+Dialogue: 0,0:00:26.32,0:00:26.48,Karaoke,,0,0,0,,Berarti lu sebenernya {\c&H000AD6FF}ya{\c&H00FFFFFF} ini
+Dialogue: 0,0:00:26.48,0:00:26.75,Karaoke,,0,0,0,,Berarti lu sebenernya ya {\c&H000AD6FF}ini{\c&H00FFFFFF}
+Dialogue: 0,0:00:26.60,0:00:26.88,Karaoke,,0,0,0,,{\c&H000AD6FF}menarik{\c&H00FFFFFF} banget ya lu punya
+Dialogue: 0,0:00:26.88,0:00:26.98,Karaoke,,0,0,0,,menarik {\c&H000AD6FF}banget{\c&H00FFFFFF} ya lu punya
+Dialogue: 0,0:00:26.98,0:00:27.13,Karaoke,,0,0,0,,menarik banget {\c&H000AD6FF}ya{\c&H00FFFFFF} lu punya
+Dialogue: 0,0:00:27.13,0:00:27.51,Karaoke,,0,0,0,,menarik banget ya {\c&H000AD6FF}lu{\c&H00FFFFFF} punya
+Dialogue: 0,0:00:27.51,0:00:27.82,Karaoke,,0,0,0,,menarik banget ya lu {\c&H000AD6FF}punya{\c&H00FFFFFF}
+Dialogue: 0,0:00:27.66,0:00:27.90,Karaoke,,0,0,0,,{\c&H000AD6FF}super{\c&H00FFFFFF} high...
+Dialogue: 0,0:00:27.90,0:00:28.29,Karaoke,,0,0,0,,super {\c&H000AD6FF}high...{\c&H00FFFFFF}
+Dialogue: 0,0:00:28.14,0:00:28.45,Karaoke,,0,0,0,,{\c&H000AD6FF}...conviction{\c&H00FFFFFF} juga bukan 100 %
+Dialogue: 0,0:00:28.45,0:00:28.66,Karaoke,,0,0,0,,...conviction {\c&H000AD6FF}juga{\c&H00FFFFFF} bukan 100 %
+Dialogue: 0,0:00:28.66,0:00:29.00,Karaoke,,0,0,0,,...conviction juga {\c&H000AD6FF}bukan{\c&H00FFFFFF} 100 %
+Dialogue: 0,0:00:29.00,0:00:29.26,Karaoke,,0,0,0,,...conviction juga bukan {\c&H000AD6FF}100{\c&H00FFFFFF} %
+Dialogue: 0,0:00:29.26,0:00:29.74,Karaoke,,0,0,0,,...conviction juga bukan 100 {\c&H000AD6FF}%{\c&H00FFFFFF}
+Dialogue: 0,0:00:29.59,0:00:29.88,Karaoke,,0,0,0,,{\c&H000AD6FF}maksud{\c&H00FFFFFF} gue.
+Dialogue: 0,0:00:29.88,0:00:30.12,Karaoke,,0,0,0,,maksud {\c&H000AD6FF}gue.{\c&H00FFFFFF}
+Dialogue: 0,0:00:30.16,0:00:30.34,Karaoke,,0,0,0,,{\c&H000AD6FF}Bukan,{\c&H00FFFFFF}
+Dialogue: 0,0:00:31.41,0:00:31.54,Karaoke,,0,0,0,,{\c&H000AD6FF}ini{\c&H00FFFFFF} menarik ya.
+Dialogue: 0,0:00:31.54,0:00:32.00,Karaoke,,0,0,0,,ini {\c&H000AD6FF}menarik{\c&H00FFFFFF} ya.
+Dialogue: 0,0:00:32.00,0:00:32.24,Karaoke,,0,0,0,,ini menarik {\c&H000AD6FF}ya.{\c&H00FFFFFF}
+Dialogue: 0,0:00:32.51,0:00:32.60,Karaoke,,0,0,0,,{\c&H000AD6FF}Pada{\c&H00FFFFFF} misalnya orang warm -warm
+Dialogue: 0,0:00:32.60,0:00:32.79,Karaoke,,0,0,0,,Pada {\c&H000AD6FF}misalnya{\c&H00FFFFFF} orang warm -warm
+Dialogue: 0,0:00:32.79,0:00:32.97,Karaoke,,0,0,0,,Pada misalnya {\c&H000AD6FF}orang{\c&H00FFFFFF} warm -warm
+Dialogue: 0,0:00:32.97,0:00:33.34,Karaoke,,0,0,0,,Pada misalnya orang {\c&H000AD6FF}warm{\c&H00FFFFFF} -warm
+Dialogue: 0,0:00:33.34,0:00:33.72,Karaoke,,0,0,0,,Pada misalnya orang warm {\c&H000AD6FF}-warm{\c&H00FFFFFF}
+Dialogue: 0,0:00:33.57,0:00:33.91,Karaoke,,0,0,0,,{\c&H000AD6FF}dragon{\c&H00FFFFFF} -dragon.
+Dialogue: 0,0:00:33.91,0:00:34.46,Karaoke,,0,0,0,,dragon {\c&H000AD6FF}-dragon.{\c&H00FFFFFF}
+Dialogue: 0,0:00:35.19,0:00:35.78,Karaoke,,0,0,0,,{\c&H000AD6FF}Kenapa{\c&H00FFFFFF} kan 100 % lu
+Dialogue: 0,0:00:35.78,0:00:36.01,Karaoke,,0,0,0,,Kenapa {\c&H000AD6FF}kan{\c&H00FFFFFF} 100 % lu
+Dialogue: 0,0:00:36.01,0:00:36.25,Karaoke,,0,0,0,,Kenapa kan {\c&H000AD6FF}100{\c&H00FFFFFF} % lu
+Dialogue: 0,0:00:36.25,0:00:36.57,Karaoke,,0,0,0,,Kenapa kan 100 {\c&H000AD6FF}%{\c&H00FFFFFF} lu
+Dialogue: 0,0:00:36.57,0:00:36.90,Karaoke,,0,0,0,,Kenapa kan 100 % {\c&H000AD6FF}lu{\c&H00FFFFFF}
+Dialogue: 0,0:00:36.75,0:00:36.90,Karaoke,,0,0,0,,{\c&H000AD6FF}kan{\c&H00FFFFFF} maksudnya gini lu bikin
+Dialogue: 0,0:00:36.90,0:00:37.41,Karaoke,,0,0,0,,kan {\c&H000AD6FF}maksudnya{\c&H00FFFFFF} gini lu bikin
+Dialogue: 0,0:00:37.41,0:00:37.46,Karaoke,,0,0,0,,kan maksudnya {\c&H000AD6FF}gini{\c&H00FFFFFF} lu bikin
+Dialogue: 0,0:00:37.45,0:00:38.07,Karaoke,,0,0,0,,kan maksudnya gini {\c&H000AD6FF}lu{\c&H00FFFFFF} bikin
+Dialogue: 0,0:00:38.07,0:00:38.62,Karaoke,,0,0,0,,kan maksudnya gini lu {\c&H000AD6FF}bikin{\c&H00FFFFFF}
+Dialogue: 0,0:00:38.47,0:00:38.60,Karaoke,,0,0,0,,{\c&H000AD6FF}gak{\c&H00FFFFFF} sih 50 %?
+Dialogue: 0,0:00:38.60,0:00:38.73,Karaoke,,0,0,0,,gak {\c&H000AD6FF}sih{\c&H00FFFFFF} 50 %?
+Dialogue: 0,0:00:38.73,0:00:39.84,Karaoke,,0,0,0,,gak sih {\c&H000AD6FF}50{\c&H00FFFFFF} %?
+Dialogue: 0,0:00:39.84,0:00:40.25,Karaoke,,0,0,0,,gak sih 50 {\c&H000AD6FF}%?{\c&H00FFFFFF}
+Dialogue: 0,0:00:40.32,0:00:40.45,Karaoke,,0,0,0,,{\c&H000AD6FF}Lu{\c&H00FFFFFF} kan saat itu kan
+Dialogue: 0,0:00:40.45,0:00:40.57,Karaoke,,0,0,0,,Lu {\c&H000AD6FF}kan{\c&H00FFFFFF} saat itu kan
+Dialogue: 0,0:00:40.57,0:00:40.73,Karaoke,,0,0,0,,Lu kan {\c&H000AD6FF}saat{\c&H00FFFFFF} itu kan
+Dialogue: 0,0:00:40.73,0:00:40.85,Karaoke,,0,0,0,,Lu kan saat {\c&H000AD6FF}itu{\c&H00FFFFFF} kan
+Dialogue: 0,0:00:40.85,0:00:41.12,Karaoke,,0,0,0,,Lu kan saat itu {\c&H000AD6FF}kan{\c&H00FFFFFF}
+Dialogue: 0,0:00:40.97,0:00:41.38,Karaoke,,0,0,0,,{\c&H000AD6FF}lagi{\c&H00FFFFFF} super high conviction dan
+Dialogue: 0,0:00:41.38,0:00:41.57,Karaoke,,0,0,0,,lagi {\c&H000AD6FF}super{\c&H00FFFFFF} high conviction dan
+Dialogue: 0,0:00:41.57,0:00:41.79,Karaoke,,0,0,0,,lagi super {\c&H000AD6FF}high{\c&H00FFFFFF} conviction dan
+Dialogue: 0,0:00:41.79,0:00:42.13,Karaoke,,0,0,0,,lagi super high {\c&H000AD6FF}conviction{\c&H00FFFFFF} dan
+Dialogue: 0,0:00:42.13,0:00:42.68,Karaoke,,0,0,0,,lagi super high conviction {\c&H000AD6FF}dan{\c&H00FFFFFF}
+Dialogue: 0,0:00:42.53,0:00:42.94,Karaoke,,0,0,0,,{\c&H000AD6FF}akhirnya{\c&H00FFFFFF} naik berapa...
+Dialogue: 0,0:00:42.94,0:00:43.16,Karaoke,,0,0,0,,akhirnya {\c&H000AD6FF}naik{\c&H00FFFFFF} berapa...
+Dialogue: 0,0:00:43.16,0:00:43.63,Karaoke,,0,0,0,,akhirnya naik {\c&H000AD6FF}berapa...{\c&H00FFFFFF}
+Dialogue: 0,0:00:43.48,0:00:44.63,Karaoke,,0,0,0,,{\c&H000AD6FF}...100{\c&H00FFFFFF} kali lipat?
+Dialogue: 0,0:00:44.63,0:00:45.29,Karaoke,,0,0,0,,...100 {\c&H000AD6FF}kali{\c&H00FFFFFF} lipat?
+Dialogue: 0,0:00:45.29,0:00:45.72,Karaoke,,0,0,0,,...100 kali {\c&H000AD6FF}lipat?{\c&H00FFFFFF}
+Dialogue: 0,0:00:45.73,0:00:45.95,Karaoke,,0,0,0,,{\c&H000AD6FF}100{\c&H00FFFFFF} kali lipat itu life
+Dialogue: 0,0:00:45.95,0:00:46.23,Karaoke,,0,0,0,,100 {\c&H000AD6FF}kali{\c&H00FFFFFF} lipat itu life
+Dialogue: 0,0:00:46.23,0:00:46.41,Karaoke,,0,0,0,,100 kali {\c&H000AD6FF}lipat{\c&H00FFFFFF} itu life
+Dialogue: 0,0:00:46.41,0:00:46.57,Karaoke,,0,0,0,,100 kali lipat {\c&H000AD6FF}itu{\c&H00FFFFFF} life
+Dialogue: 0,0:00:46.57,0:00:46.90,Karaoke,,0,0,0,,100 kali lipat itu {\c&H000AD6FF}life{\c&H00FFFFFF}
+Dialogue: 0,0:00:46.75,0:00:46.97,Karaoke,,0,0,0,,{\c&H000AD6FF}changing{\c&H00FFFFFF} money lah.
+Dialogue: 0,0:00:46.97,0:00:47.22,Karaoke,,0,0,0,,changing {\c&H000AD6FF}money{\c&H00FFFFFF} lah.
+Dialogue: 0,0:00:47.22,0:00:47.47,Karaoke,,0,0,0,,changing money {\c&H000AD6FF}lah.{\c&H00FFFFFF}
+Dialogue: 0,0:00:47.95,0:00:48.17,Karaoke,,0,0,0,,{\c&H000AD6FF}Lu{\c&H00FFFFFF} masukin 50 % Porto,
+Dialogue: 0,0:00:48.17,0:00:48.62,Karaoke,,0,0,0,,Lu {\c&H000AD6FF}masukin{\c&H00FFFFFF} 50 % Porto,
+Dialogue: 0,0:00:48.62,0:00:48.82,Karaoke,,0,0,0,,Lu masukin {\c&H000AD6FF}50{\c&H00FFFFFF} % Porto,
+Dialogue: 0,0:00:48.82,0:00:49.10,Karaoke,,0,0,0,,Lu masukin 50 {\c&H000AD6FF}%{\c&H00FFFFFF} Porto,
+Dialogue: 0,0:00:49.10,0:00:49.97,Karaoke,,0,0,0,,Lu masukin 50 % {\c&H000AD6FF}Porto,{\c&H00FFFFFF}
+Dialogue: 0,0:00:49.98,0:00:50.69,Karaoke,,0,0,0,,{\c&H000AD6FF}naik{\c&H00FFFFFF} 100x.
+Dialogue: 0,0:00:50.69,0:00:51.41,Karaoke,,0,0,0,,naik {\c&H000AD6FF}100x.{\c&H00FFFFFF}
+Dialogue: 0,0:00:52.19,0:00:52.82,Karaoke,,0,0,0,,{\c&H000AD6FF}Langsung{\c&H00FFFFFF} punya 51x serta total.
+Dialogue: 0,0:00:52.82,0:00:53.01,Karaoke,,0,0,0,,Langsung {\c&H000AD6FF}punya{\c&H00FFFFFF} 51x serta total.
+Dialogue: 0,0:00:53.01,0:00:54.23,Karaoke,,0,0,0,,Langsung punya {\c&H000AD6FF}51x{\c&H00FFFFFF} serta total.
+Dialogue: 0,0:00:54.23,0:00:54.73,Karaoke,,0,0,0,,Langsung punya 51x {\c&H000AD6FF}serta{\c&H00FFFFFF} total.
+Dialogue: 0,0:00:54.73,0:00:55.12,Karaoke,,0,0,0,,Langsung punya 51x serta {\c&H000AD6FF}total.{\c&H00FFFFFF}
