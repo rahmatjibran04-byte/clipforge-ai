@@ -1,0 +1,135 @@
+{
+  "stage": "done",
+  "progress": 100,
+  "startedAt": "2026-12-02T15:42:13.735Z",
+  "updatedAt": "2026-12-02T16:05:44.314Z",
+  "result": {
+    "input": "demo/test-input.mp4",
+    "model": "small",
+    "probe": {
+      "duration": 310,
+      "width": 1280,
+      "height": 720,
+      "videoCodec": "h264",
+      "audioCodec": "aac"
+    },
+    "moment": {
+      "start": 155.44,
+      "end": 210.46,
+      "duration": 55.02,
+      "score": 0.752,
+      "breakdown": {
+        "numbers": 1,
+        "hook": 1,
+        "question": 0.14,
+        "energy": 0.71,
+        "density": 0.9,
+        "repetition": 0.5,
+        "boundary": 0.64,
+        "silence": 0.41
+      },
+      "text": "Lu kalau misalnya di super bullish kayak gitu lu berapa percent... ...dari portfolio yang lu biasanya willing buat taro? Mungkin ini contohnya ada study case gue sempat sizing lumayan... ...gede di tram di tram itu gue pas market cap kecil... ...gue sizing hampir 50 % lah. Tapi saat itu di tram itu sudah super high conviction. Berarti lu sebenernya ya ini menarik banget ya lu punya super high... ...conviction juga bukan 100 % maksud gue. Bukan, ini menarik ya. Pada misalnya orang warm -warm dragon -dragon. Kenapa kan 100 % lu kan maksudnya gini lu bikin gak sih 50 %? Lu kan saat itu kan lagi super high conviction dan akhirnya naik berapa... ...100 kali lipat? 100 kali lipat itu life changing money lah. Lu masukin 50 % Porto, naik 100x. Langsung punya 51x serta total.",
+      "headline": "50% → 100X",
+      "topWords": [
+        "super",
+        "tram",
+        "high",
+        "conviction",
+        "misalnya",
+        "berapa",
+        "sizing",
+        "saat"
+      ],
+      "candidates": [
+        {
+          "start": 155.44,
+          "end": 210.46,
+          "score": 0.752,
+          "breakdown": {
+            "numbers": 1,
+            "hook": 1,
+            "question": 0.14,
+            "energy": 0.71,
+            "density": 0.9,
+            "repetition": 0.5,
+            "boundary": 0.64,
+            "silence": 0.41
+          }
+        },
+        {
+          "start": 130.02,
+          "end": 189.8,
+          "score": 0.743,
+          "breakdown": {
+            "numbers": 1,
+            "hook": 1,
+            "question": 0.04,
+            "energy": 0.73,
+            "density": 0.98,
+            "repetition": 0.5,
+            "boundary": 0.44,
+            "silence": 0.41
+          }
+        },
+        {
+          "start": 95.3,
+          "end": 155.16,
+          "score": 0.738,
+          "breakdown": {
+            "numbers": 1,
+            "hook": 0.88,
+            "question": 0.03,
+            "energy": 0.7,
+            "density": 0.93,
+            "repetition": 0.75,
+            "boundary": 0.14,
+            "silence": 0.19
+          }
+        },
+        {
+          "start": 120.02,
+          "end": 180,
+          "score": 0.738,
+          "breakdown": {
+            "numbers": 1,
+            "hook": 1,
+            "question": 0.04,
+            "energy": 0.7,
+            "density": 0.98,
+            "repetition": 0.5,
+            "boundary": 0.29,
+            "silence": 0.34
+          }
+        },
+        {
+          "start": 90.14,
+          "end": 150.08,
+          "score": 0.732,
+          "breakdown": {
+            "numbers": 1,
+            "hook": 0.88,
+            "question": 0.03,
+            "energy": 0.68,
+            "density": 0.96,
+            "repetition": 0.75,
+            "boundary": 0,
+            "silence": 0.19
+          }
+        }
+      ]
+    },
+    "outputs": {
+      "short": "demo/out/short.mp4",
+      "thumbnail": "demo/out/thumbnail.png"
+    },
+    "timings": {
+      "probe": 2.276,
+      "asr": 1059.906,
+      "score": 2.205,
+      "captions": 1.488,
+      "render": 320.914,
+      "thumbnail": 23.788
+    },
+    "totalSec": 1411
+  }
+}
