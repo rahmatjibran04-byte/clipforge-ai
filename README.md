@@ -4,14 +4,14 @@
 best moment, cuts it into a vertical Short with karaoke subtitles, and renders
 a thumbnail — no account, no YouTube connection, no paid API.
 
-Built for **SLAY HACKS 2026** (Devpost, deadline 8 Dec 2026 05:00 WIB).
+Built for **SLAY HACKS 2026** (Devpost) — submitted 7 Dec 2026.
 
 <p align="center">
   <img src="demo/out/thumbnail.png" width="300" alt="Thumbnail: 50% → 100X">
   <img src="demo/out/qa/fix-subs-after/t51.00.png" width="300" alt="Short frame: karaoke subtitles, active word '100x.' in yellow">
 </p>
 
-> **Demo video (2–4 min) coming soon** — the walkthrough video is being recorded; the Short below is already verified end-to-end.
+> **Demo video (2–4 min):** https://youtu.be/dN7tzESW8Y8 — the walkthrough video for SLAY HACKS 2026; the Short below is already verified end-to-end.
 
 ## Results — verified on a real video
 
